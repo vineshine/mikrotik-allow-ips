@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-09_06:55:19_Beijing",
+  "generated_at": "2026-12-26_07:27:15_Beijing",
   "timezone": "Asia/Shanghai",
   "regions": {
     "500000": "Chongqing",
@@ -11,10 +11,10 @@
     "https://cdn.jsdelivr.net/gh/metowolf/iplist@master/data/cncity/{code}.txt"
   ],
   "source_counts": {
-    "500000": 296,
+    "500000": 300,
     "510000": 536
   },
-  "network_count_after_collapse": 794,
-  "network_sha256": "fb701850e770f77daada1e06f26fc2273764b4c713a7bc210c60d24520b7a234",
+  "network_count_after_collapse": 798,
+  "network_sha256": "8b2cf0617d4ac0a7fe6912622b8f326f935d36f31d8ea6be2e9d194581de02a0",
   "output_file": "dist/allow_ips.rsc"
 }
