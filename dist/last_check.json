@@ -1,7 +1,7 @@
 {
-  "checked_at": "2026-12-26_07:27:15_Beijing",
+  "checked_at": "2026-12-27_06:49:45_Beijing",
   "timezone": "Asia/Shanghai",
-  "cidr_changed": true,
+  "cidr_changed": false,
   "source_counts": {
     "500000": 300,
     "510000": 536
